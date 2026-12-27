@@ -13,7 +13,7 @@
 		"build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
 		"dev": "cross-env NODE_ENV=development tsx watch src/",
 		"typecheck": "tsc -p tsconfig.json --noEmit",
-		"lint": "eslint . --fix && prettier --write .",
+		"lint": "eslint . --fix && prettier --write . --log-level warn",
 		"lint:check": "prettier --check . && eslint .",
 		"test": "npm run lint && npm run typecheck && npm run test:run",
 		"test:ci": "npm run lint:check && npm run typecheck && npm run test:run",
@@ -49,6 +49,10 @@
 		"typescript": "^5.9.3",
 		"vitest": "^4.1.2"
 	},
+	"repository": {
+		"url": "https://github.com/{{ remrg:var organization }}/{{ remrg:var project-name }}"
+	},
+	"keywords": [],
 	"main": "dist/src/index.js",
 	"files": [
 		"dist",
