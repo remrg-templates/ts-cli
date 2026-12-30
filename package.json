@@ -28,7 +28,7 @@
 	"dependencies": {
 		"ts-appconfig": "^2.0.1",
 		"ts-async-bootstrap": "^3.0.0",
-		"ts-commands": "^2.0.3",
+		"ts-commands": "^3.0.0",
 		"ts-error-handler": "^2.0.0",
 		"ts-tiny-log": "^2.0.0"
 	},
